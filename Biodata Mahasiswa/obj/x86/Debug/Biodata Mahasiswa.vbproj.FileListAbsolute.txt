@@ -1,0 +1,9 @@
+D:\MATERI KULIAH\SEMESTER 4\Software Arsitektur\Biodata Mahasiswa\Biodata Mahasiswa\obj\x86\Debug\Biodata_Mahasiswa.Form1.resources
+D:\MATERI KULIAH\SEMESTER 4\Software Arsitektur\Biodata Mahasiswa\Biodata Mahasiswa\obj\x86\Debug\Biodata_Mahasiswa.Resources.resources
+D:\MATERI KULIAH\SEMESTER 4\Software Arsitektur\Biodata Mahasiswa\Biodata Mahasiswa\obj\x86\Debug\Biodata Mahasiswa.vbproj.GenerateResource.Cache
+D:\MATERI KULIAH\SEMESTER 4\Software Arsitektur\Biodata Mahasiswa\Biodata Mahasiswa\bin\Debug\Biodata Mahasiswa.exe
+D:\MATERI KULIAH\SEMESTER 4\Software Arsitektur\Biodata Mahasiswa\Biodata Mahasiswa\bin\Debug\Biodata Mahasiswa.pdb
+D:\MATERI KULIAH\SEMESTER 4\Software Arsitektur\Biodata Mahasiswa\Biodata Mahasiswa\bin\Debug\Biodata Mahasiswa.xml
+D:\MATERI KULIAH\SEMESTER 4\Software Arsitektur\Biodata Mahasiswa\Biodata Mahasiswa\obj\x86\Debug\Biodata Mahasiswa.exe
+D:\MATERI KULIAH\SEMESTER 4\Software Arsitektur\Biodata Mahasiswa\Biodata Mahasiswa\obj\x86\Debug\Biodata Mahasiswa.xml
+D:\MATERI KULIAH\SEMESTER 4\Software Arsitektur\Biodata Mahasiswa\Biodata Mahasiswa\obj\x86\Debug\Biodata Mahasiswa.pdb
